@@ -1,5 +1,5 @@
 from smolagents import CodeAgent, LiteLLMModel
-from tools import get_fake_weather, fake_multiply
+from str_tools import get_fake_weather, fake_multiply
 
 # connect to local Ollama using LiteLLMModel
 model = LiteLLMModel(
